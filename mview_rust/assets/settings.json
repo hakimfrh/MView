@@ -1,0 +1,19 @@
+{
+  "theme_mode": "dark",
+  "oled_glow": "Cyan",
+  "hardware_contrast": 200,
+  "selected_port": "",
+  "baud_rate": 115200,
+  "target_fps": 30,
+  "audio_mic_device": null,
+  "audio_output_device": 0,
+  "audio_spec_source": "output",
+  "spectrum_algorithm": "pink_noise",
+  "treble_boost": 0.75,
+  "spectrum_dynamic_range": 36.0,
+  "output_gain": 1.0,
+  "mic_gain": 1.8,
+  "decay_speed": 0.18,
+  "active_nav": "Dashboard",
+  "current_template_index": 9
+}

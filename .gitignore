@@ -1,0 +1,39 @@
+# Rust (mview_rust)
+**/target/
+**/*.rs.bk
+**/*.pdb
+**/*.exe
+
+# Python (mview_python)
+**/__pycache__/
+**/*.py[cod]
+*$py.class
+**/venv/
+**/.venv/
+**/build/
+**/dist/
+**/*.rar
+**/*.zip
+
+# Flutter / Android (mview_connect)
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/.idea/
+**/*.iml
+**/android/.gradle/
+**/android/.kotlin/
+**/android/local.properties
+**/android/**/build/
+**/android/gradlew
+**/android/gradlew.bat
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
